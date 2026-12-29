@@ -1,5 +1,7 @@
 # ShardWitness
 
+[Release 0.1.0](https://github.com/rygraham20-cpu/shardwitness/releases/tag/shardwitness-v0.1.0) · [Interactive demo](https://rygraham20-cpu.github.io/shardwitness/) · [API guide](docs/guide.md) · [Starter issue](https://github.com/rygraham20-cpu/shardwitness/issues/1)
+
 **Split a test suite across CI workers and check every assignment against the JUnit reports.**
 
 Five tests were scheduled. Five passed. Did the refund test actually run? If two workers ran the same case, a green total can hide a missing one. ShardWitness uses a full reference run to build a deterministic schedule, then reconciles the identity, location and outcome of every reported test.
@@ -8,7 +10,16 @@ For maintainers moving a test suite to parallel jobs, reviewing a change to a te
 
 ## Get started
 
-Download the **source archive** for version 0.1.0 and extract it. Open a terminal in the directory with this README. Install Python 3.11 or newer. On Windows use `py` if needed. Create a virtual environment with `python -m venv .venv`. Activate with `source .venv/bin/activate` on macOS or Linux or `.venv\Scripts\activate.bat` in Windows Command Prompt.
+For the CLI and library alone, run these commands in a Python 3.11+ virtual environment.
+
+```sh
+python -m pip install https://github.com/rygraham20-cpu/shardwitness/releases/download/shardwitness-v0.1.0/shardwitness-0.1.0-py3-none-any.whl
+shardwitness --help
+```
+
+### Run the bundled examples
+
+Download the [0.1.0 source archive](https://github.com/rygraham20-cpu/shardwitness/releases/download/shardwitness-v0.1.0/shardwitness-0.1.0.tar.gz) and extract it. Open a terminal in the directory with this README. Install Python 3.11 or newer. On Windows use `py` if needed. Create a virtual environment with `python -m venv .venv`. Activate with `source .venv/bin/activate` on macOS or Linux or `.venv\Scripts\activate.bat` in Windows Command Prompt.
 
 ```sh
 python -m pip install .
